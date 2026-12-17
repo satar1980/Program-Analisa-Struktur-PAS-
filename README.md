@@ -53,7 +53,7 @@ geometri, definisikan, tugaskan (assign), jalankan, lalu baca hasil.
 - Berkas versi lama tetap dapat dibuka; section dan material default dibuat
   otomatis.
 
-## Intall
+## Install Dependensi
 
 Dependensi: GCC, GTK+ 3 (dengan Cairo), dan pkg-config.
 
